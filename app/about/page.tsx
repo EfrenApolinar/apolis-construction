@@ -1,3 +1,5 @@
+export const metadata ={ title: "About Us" };
+
 export default function AboutPage(){
     return (
         <main className = "min-h-screen bg-mist-700 pt-32 px-6">
