@@ -12,7 +12,7 @@ export default function Header(){
         <header className =" fixed top-0 left-0 w-full z-50 bg-zinc-950/60 backdrop-blur-md">
             <div className = "max-w-6xl mx-auto px-6 py-5 flex items-center justify-between">
                 <Link href = "/" className ="flex items-center gap-3 text-white font-extrabold uppercase tracking-wide">
-                <img src="/apolis-logo.png" alt ="Apolis Construction logo" className="h-9 w-auto"/>
+                <img src="/apolis_logo.png" alt ="Apolis Construction logo" className="h-9 w-auto"/>
                 Apolis Construction
                 </Link>
                 <nav className= "hidden md:flex items-center gap-8">
