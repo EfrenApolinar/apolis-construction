@@ -1,3 +1,4 @@
+export const metadata = { title: "Gallery" };
 export default function Gallery(){
     return(
         <main className = "min-h-screen bg-teal-900 pt-32 px-6">
