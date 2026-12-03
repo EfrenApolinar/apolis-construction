@@ -20,7 +20,10 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Apolis Construction",
+  title: {
+    default:"Apolis Construction",
+    template: "%s | Apolis Construction",
+  },
   description: "Quality construction serving Los Angeles and the South Bay for over two decades.",
 };
 
