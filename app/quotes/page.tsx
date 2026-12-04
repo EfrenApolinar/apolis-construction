@@ -50,10 +50,12 @@ export default function Quote(){
                             </li>
                         ))}
                     </ol>
+                    <div className = "mt-12">
+                        <QuoteForm />
+                    </div>
+                    
                 </div>
             </section>
-                <QuoteForm/>
-            </div>
 
         </main>
     );
