@@ -26,7 +26,7 @@ export default function Quote(){
         <main className="min-h-screen grid lg:grid-cols-2 bg-zinc-950">
             <div className="hidden lg:grid grid-rows-2 sticky top-0 h-screen">
                 <img src= "/quote_left.jpg" alt ="" className= "w-full h-full object-cover" />
-                <img src ="/quote_right.jpg" alt="" className= "w-full h-full object-cover"/>
+                
             </div>
 
             {/*right side*/}
