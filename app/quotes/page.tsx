@@ -29,8 +29,29 @@ export default function Quote(){
                 <img src ="/quote_right.jpg" alt="" className= "w-full h-full object-cover"/>
             </div>
 
-            {/*left side*/}
-            
+            {/*right side*/}
+            <section className="bg-[#1a2421]">
+                <div className= "max-w-xl md:px-12 pt-32 pb-20">
+                    <h1 className= "text2xl md:text-3xl font-semibold uppercase text-white">
+                        Book an Estimate
+                    </h1>
+                    <p className="mt-4 text-lg md:text-xl font-light text-zinc-300 leading-relaxed">
+                        Every project starts with a conversation. Tell us what you have in mind and we'll walk with you through the rest.
+                    </p>
+
+                    <ol className ="mt-10 border-t border-white/15">
+                        {steps.map((step,i) => (
+                            <li key ={step.title} className="flex gap-6 py-5 border-b border-white/15">
+                                <span className="text-xs font-semibold text-zinc-400 pt-1">
+                                    {String(i+1).padStart(2,"0")}
+                                </span>
+                                <h2 className="text-white font-medium">{step.title}</h2>
+                                <p className="mt-1 text-sm text-zinc-400">{step.text}</p>
+                            </li>
+                        ))}
+                    </ol>
+                </div>
+            </section>
                 <QuoteForm/>
             </div>
 
