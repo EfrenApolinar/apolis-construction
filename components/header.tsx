@@ -16,7 +16,7 @@ export default function Header(){
                 <img 
                 src ="/apolis_wordmark.png"
                 alt="Apolis Construction wordmark"
-                className="h-6 md:h8 w-auto"
+                className="h-6 md:h-8 w-auto"
                 />
                 </Link>
                 <nav className= "hidden md:flex items-center gap-8">
