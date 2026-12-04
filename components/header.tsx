@@ -3,7 +3,7 @@ import Link from "next/link";
 const navLinks = [
     {label: "Company", href:"/about"},
     {label: "Services", href:"/services"},
-    {label: "Gallery", href:"/gallery"},
+    //{label: "Gallery", href:"/gallery"}, // hidden until we have projects to show
     
 ];
 
