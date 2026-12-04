@@ -1,13 +1,72 @@
 export const metadata = { title: "Services"};
 
+const services = [
+    {
+        title: "Kitchen & Bathroom Remodels",
+        text: "Full renovations, from layout changes and cabinetry to tile, fixture, countertops, and lighting."
+    },
+
+    {
+        title: "Additions & New Construction",
+        text: "Room additions, ADUs, and ground-up builds to fit your property"
+    },
+
+    {
+        title: "Interior Renovations & Repairs",
+        text: "Framing, drywall, floring, doors, and trim, whether it's a whole floor plan or one room that needs fixing."
+    },
+
+    {
+        title: "Interior & Exterior Painting",
+        text: "Careful prep and clean finishes for walls, ceilings, trim, cabinets, and full exteriors."
+    },
+
+    {
+        title: "Concrete & Exterior Work",
+        text: "Driveways, patios, walkways, and exterior repairs built to hold up to Southern California weather."
+    },
+
+    {
+        title: "Block Walls, Fencing & Iron Work",
+        text: "Block walls, wood and vinyl fencing, and custom ornamental welding for gates, railings, and security features."
+    }
+]
+
+const strengths =[
+    {
+        title:"Licensed & Insured",
+        text:"CSLB License #000000. You're protected on every job."
+    },
+
+    {
+        title:"Family-Owned, 20+ Years",
+        text:"Two decades of building trust with homeowners and businesses across Los Angeles."
+    },
+
+    {
+        title:"Free Estimates",
+        text:"Get a no-obligation quote for any project, big or small."
+    },
+
+    {
+        title:"",
+        text:""
+    }
+]
+
 export default function Services(){
     return (
-    <main className = "min-h-screen bg-taupe-300 pt-32 px-6">
-        <h1 className ="text-4xl font-bold text-slate-950 uppercase">
-        Our Services
-    
-        </h1>
-
-    </main>
+        //Hero Section
+        <section className = "bg-[#1a2421] px-6 lg:px-12 pt-40 pb-16">
+            <div className= "max-w-4xl">
+                <p className = "text-xs font-semibold uppercase tracking-widest text-zinc-400">
+                    Family-Owned, Licensed & Insured General Contractor
+                </p>
+                <h1 className = "mt-6 text4xl md:text-6xl font-light text-white leading-tight">
+                    Construction built arund how you live and work
+                </h1>
+            </div>
+            
+        </section>
     );
 }
