@@ -5,32 +5,38 @@ export const metadata = { title: "Services"};
 const services = [
     {
         title: "Kitchen & Bathroom Remodels",
-        text: "Full renovations, from layout changes and cabinetry to tile, fixture, countertops, and lighting."
+        text: "Full renovations, from layout changes and cabinetry to tile, fixture, countertops, and lighting.",
+        image:""
     },
 
     {
         title: "Additions & New Construction",
-        text: "Room additions, ADUs, and ground-up builds to fit your property"
+        text: "Room additions, ADUs, and ground-up builds to fit your property",
+        image:""
     },
 
     {
         title: "Interior Renovations & Repairs",
-        text: "Framing, drywall, floring, doors, and trim, whether it's a whole floor plan or one room that needs fixing."
+        text: "Framing, drywall, flooring, doors, and trim, whether it's a whole floor plan or one room that needs fixing.",
+        image:""
     },
 
     {
         title: "Interior & Exterior Painting",
-        text: "Careful prep and clean finishes for walls, ceilings, trim, cabinets, and full exteriors."
+        text: "Careful prep and clean finishes for walls, ceilings, trim, cabinets, and full exteriors.",
+        image:""
     },
 
     {
         title: "Concrete & Exterior Work",
-        text: "Driveways, patios, walkways, and exterior repairs built to hold up to Southern California weather."
+        text: "Driveways, patios, walkways, and exterior repairs built to hold up to Southern California weather.",
+        image:""
     },
 
     {
         title: "Block Walls, Fencing & Iron Work",
-        text: "Block walls, wood and vinyl fencing, and custom ornamental welding for gates, railings, and security features."
+        text: "Block walls, wood and vinyl fencing, and custom ornamental welding for gates, railings, and security features.",
+        image:""
     }
 ]
 
@@ -84,6 +90,24 @@ export default function Services(){
             alt = "Exterior Work"
             className = "w-full h-[50vh] md:h-[70vh] object-cover"
             />
+            {/*strengths section*/}
+            <section className = "px-6 lg:px-12 py-16 border-b boirder-white/10">
+                <div className = "grid sm:grid-cols-4 gap-10">
+                    {strengths.map((item)=>(
+                        <div key ={item.title} className= "border-t border-white/20 pt-6">
+                            <h2 className = "text-sm font-semibold uppercase tracking-widest text-white">
+                                {item.title}
+                            </h2>
+                            <p className ="mt-3 text-sm text-zinc-400 leading-relaxed">
+                                {item.text}
+                            </p>
+                        </div>
+                    ))}
+                    </div>
+            
+            </section>
+
+
         </main>
     );
 }
