@@ -58,29 +58,37 @@ const strengths =[
 
 export default function Services(){
     return (
+        <main className = "bg-zinc-950">
         //Hero Section
-        <section className = "bg-[#1a2421] px-6 lg:px-12 pt-40 pb-16">
-            <div className= "max-w-4xl">
-                <p className = "text-xs font-semibold uppercase tracking-widest text-zinc-400">
-                    Family-Owned, Serving the Greater Los Angeles Area since 2004
-                </p>
-                <h1 className = "mt-6 text4xl md:text-6xl font-light text-white leading-tight">
-                    Construction built arund how you live and work
-                </h1>
-                <p className ="mt-6 max-w-2xl text-lg font-light text-zinc-300 leading-relaxed">
-                    Residentialand commercial work across Los Angeles and the South Bay.
+            <section className = "bg-[#1a2421] px-6 lg:px-12 pt-40 pb-16">
+                <div className= "max-w-4xl">
+                    <p className = "text-xs font-semibold uppercase tracking-widest text-zinc-400">
+                        Family-Owned, Serving the Greater Los Angeles Area since 2004
+                    </p>
+                    <h1 className = "mt-6 text4xl md:text-6xl font-light text-white leading-tight">
+                        Construction built arund how you live and work
+                    </h1>
+                    <p className ="mt-6 max-w-2xl text-lg font-light text-zinc-300 leading-relaxed">
+                        Residentialand commercial work across Los Angeles and the South Bay.
                     From a single repair to a full build, one team handles it start to finish.
-                </p>
-            </div>
+                    </p>
+                </div>
             
-            <div className = "mt-10 flex flex-wrap gap-3">
-                <Link
-                    href = "/quotes"
-                    className = "bg-white text-zinc-950 text-xs font-semibold uppercase tracking-widest px-8 py-4 hover:bg-zinc-200 transtion-colors"
-                >
-                    Request a Quote
-                </Link>
-            </div>
-        </section>
+                <div className = "mt-10 flex flex-wrap gap-3">
+                    <Link
+                        href = "/quotes"
+                        className = "bg-white text-zinc-950 text-xs font-semibold uppercase tracking-widest px-8 py-4 hover:bg-zinc-200 transtion-colors"
+                    >
+                        Request a Quote
+                    </Link>
+                </div>
+            </section>
+
+            <img
+            src = "/exterior_work.jpg"
+            alt = "Exterior Work"
+            className = "w-full h-[50vh] md:h-[70vh] object-cover"
+            />
+        </main>
     );
 }
