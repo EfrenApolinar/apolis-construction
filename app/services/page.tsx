@@ -75,14 +75,7 @@ export default function Services(){
                     </p>
                 </div>
             
-                <div className = "mt-10 flex flex-wrap gap-3">
-                    <Link
-                        href = "/quotes"
-                        className = "bg-white text-zinc-950 text-xs font-semibold uppercase tracking-widest px-8 py-4 hover:bg-zinc-200 transition-colors"
-                    >
-                        Request a Quote
-                    </Link>
-                </div>
+               
             </section>
 
             <img
