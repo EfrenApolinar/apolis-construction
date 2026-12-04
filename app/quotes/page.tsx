@@ -12,7 +12,7 @@ const steps = [
         text: "We'll contact you to talk through the scope and set up a time to see the site.",
     },
     {
-        title: "ONn-Site Walkthrough",
+        title: "On-Site Walkthrough",
         text:"We visit, take measurements, and go over materials, options, and any concerns"
     },
     {
@@ -23,11 +23,16 @@ const steps = [
 
 export default function Quote(){
     return (
-        <main className="min-h-screen bg-olive-50 pt-32 px-6">
-            <h1 className="text-4xl font-bold text-black uppercase">
-                Book an Estimate
+        <main className="min-h-screen grid lg:grid-cols-2 bg-zinc-950">
+            <div className="hidden lg:grid grid-rows-2 sticky top-0 h-screen">
+                <img src= "/quote_left.jpg" alt ="" className= "w-full h-full object-cover" />
+                <img src ="/quote_right.jpg" alt="" className= "w-full h-full object-cover"/>
+            </div>
+
+            {/*left side*/}
+            
                 <QuoteForm/>
-            </h1>
+            </div>
 
         </main>
     );
