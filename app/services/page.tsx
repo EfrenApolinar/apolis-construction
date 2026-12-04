@@ -61,10 +61,10 @@ export default function Services(){
                         Family-Owned, Serving the Greater Los Angeles Area since 2004
                     </p>
                     <h1 className = "mt-6 text-4xl md:text-6xl font-light text-white leading-tight">
-                        Construction built arund how you live and work
+                        Construction built around how you live and work
                     </h1>
                     <p className ="mt-6 max-w-2xl text-lg font-light text-zinc-300 leading-relaxed">
-                        Residentialand commercial work across Los Angeles and the South Bay.
+                        Residential and commercial work across Los Angeles and the South Bay.
                     From a single repair to a full build, one team handles it start to finish.
                     </p>
                 </div>
