@@ -59,7 +59,7 @@ const strengths =[
 
 export default function Services(){
     return (
-        <main className = "bg-zinc-950">
+        <main className = "#D8DFD8">
         {/*Hero Section*/}
             <section className = "bg-[#1a2421] px-6 lg:px-12 pt-40 pb-16">
                 <div className= "max-w-4xl">
