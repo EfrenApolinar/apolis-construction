@@ -74,6 +74,13 @@ export default function Header(){
                             {link.label}
                         </Link>
                     ))}
+                    <Link
+                        href = "/quotes"
+                        onClick ={() => setMenuOpen(false)}
+                        className = "mt-6 block text-center bg-zinc-900 text-sm font-semibold uppercase px-6 py-3 rounded-full"
+                        >
+                            Request a Quote
+                        </Link>
                 </nav>
             )}
         </header>
