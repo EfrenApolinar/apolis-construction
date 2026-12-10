@@ -5,7 +5,7 @@ export default function Home(){
         <section className = "relative min-h-screen flex items-center justify-center">
           {/*Background photo */}
           <img
-          src = "/hero.jpg"
+          src = "/holiday-home.jpg"
           alt =""
           className = "absolute inset-0 w-full h-full object-cover"
           />
