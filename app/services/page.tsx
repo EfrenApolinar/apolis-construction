@@ -5,7 +5,7 @@ export const metadata = { title: "Services"};
 const services = [
     {
         title: "Kitchen & Bathroom Remodels",
-        text: "Full renovations, from layout changes and cabinetry to tile, fixture, countertops, and lighting.",
+        text: "Full renovations, from layout changes and cabinetry to tile, fixtures, countertops, and lighting.",
         image:"/service/bathroom_remo.jpeg"
     },
 
