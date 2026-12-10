@@ -60,7 +60,7 @@ const strengths =[
 export default function Services(){
     return (
         <main className = "bg-zinc-950">
-        //Hero Section
+        {/*Hero Section*/}
             <section className = "bg-[#1a2421] px-6 lg:px-12 pt-40 pb-16">
                 <div className= "max-w-4xl">
                     <p className = "text-xs font-semibold uppercase tracking-widest text-zinc-400">
@@ -118,7 +118,7 @@ export default function Services(){
                         />
 
                         <div className = "lg:w-1/=2">
-                            <span clasName = "text-xsd font-semibold text-zinc-500">
+                            <span className = "text-xs font-semibold text-zinc-500">
                                 {String(i+1).padStart(2, "0")}
                             </span>
 
