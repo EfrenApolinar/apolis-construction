@@ -6,44 +6,44 @@ const services = [
     {
         title: "Kitchen & Bathroom Remodels",
         text: "Full renovations, from layout changes and cabinetry to tile, fixture, countertops, and lighting.",
-        image:""
+        image:"/service/bathroom_remo.jpeg"
     },
 
     {
         title: "Additions & New Construction",
         text: "Room additions, ADUs, and ground-up builds to fit your property",
-        image:""
+        image:"/service/home_addition.jpg"
     },
 
     {
         title: "Interior Renovations & Repairs",
         text: "Framing, drywall, flooring, doors, and trim, whether it's a whole floor plan or one room that needs fixing.",
-        image:""
+        image:"/service/interior_repair.jpg"
     },
 
     {
         title: "Interior & Exterior Painting",
         text: "Careful prep and clean finishes for walls, ceilings, trim, cabinets, and full exteriors.",
-        image:""
+        image:"/service/interior_paint.jpg"
     },
 
     {
         title: "Concrete & Exterior Work",
         text: "Driveways, patios, walkways, and exterior repairs built to hold up to Southern California weather.",
-        image:""
+        image:"/service/concrete.jpeg"
     },
 
     {
         title: "Block Walls, Fencing & Iron Work",
         text: "Block walls, wood and vinyl fencing, and custom ornamental welding for gates, railings, and security features.",
-        image:""
+        image:"/service/fencing.jpg"
     }
 ]
 
 const strengths =[
     {
         title:"Licensed & Insured",
-        text:"CSLB License #000000. You're protected on every job."
+        text:"CSLB License #1159771. You're protected on every job."
     },
 
     {
