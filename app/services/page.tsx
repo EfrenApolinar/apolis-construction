@@ -18,7 +18,7 @@ const services = [
     {
         title: "Interior Renovations & Repairs",
         text: "Framing, drywall, flooring, doors, and trim, whether it's a whole floor plan or one room that needs fixing.",
-        image:"/service/interior_repair.jpg"
+        image:"/service/interior_renovation.jpg"
     },
 
     {
