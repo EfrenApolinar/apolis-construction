@@ -84,8 +84,8 @@ export default function Services(){
             className = "w-full h-[50vh] md:h-[70vh] object-cover"
             />
             {/*strengths section*/}
-            <section className = "px-6 lg:px-12 py-16 border-b boirder-white/10">
-                <div className = "grid sm:grid-cols-4 gap-10">
+            <section className = "px-6 lg:px-12 py-16 border-b border-white/10">
+                <div className = "grid md:grid-cols-3 gap-10">
                     {strengths.map((item)=>(
                         <div key ={item.title} className= "border-t border-white/20 pt-6">
                             <h2 className = "text-sm font-semibold uppercase tracking-widest text-white">
@@ -117,7 +117,7 @@ export default function Services(){
                         className = "w-full lg:w-1/2 aspect-[4/3] object-cover"
                         />
 
-                        <div className = "lg:w-1/=2">
+                        <div className = "lg:w-1/2">
                             <span className = "text-xs font-semibold text-zinc-500">
                                 {String(i+1).padStart(2, "0")}
                             </span>
