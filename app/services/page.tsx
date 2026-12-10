@@ -30,7 +30,7 @@ const services = [
     {
         title: "Concrete & Exterior Work",
         text: "Driveways, patios, walkways, and exterior repairs built to hold up to Southern California weather.",
-        image:"/service/concrete.jpeg"
+        image:"/service/concrete_side.png"
     },
 
     {
