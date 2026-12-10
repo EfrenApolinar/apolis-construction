@@ -15,7 +15,7 @@ export default function Home(){
 
           {/*Content */}
           <div className ="relative z-10 text-center px-6 max-w-3xl">
-            <h1 className = "text-6xl md:text-7xl font-extrabold uppercase text-white leading-none tracking-tight">
+            <h1 className = "text-4xl sm:text-6xl md:text-8xl font-extrabold uppercase text-white leading-none tracking-tight">
               Craftsmanship. Integrity. Results
             </h1>
             <p className= "text-white mt-6 max-w-lg mx-auto">
