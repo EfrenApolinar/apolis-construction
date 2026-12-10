@@ -11,6 +11,8 @@ const navLinks = [
 ];
 
 export default function Header(){
+    const [isMenuOpen, setMenuOpen]  =useState(false);
+
     return (
         <header className =" fixed top-0 left-0 w-full z-50 bg-zinc-950/40 backdrop-blur-md">
             <div className = "max-w-6xl mx-auto px-6 py-5 flex items-center justify-between">
@@ -22,6 +24,7 @@ export default function Header(){
                 className="h-6 md:h-8 w-auto"
                 />
                 </Link>
+                {/*destop nav */}
                 <nav className= "hidden md:flex items-center gap-8">
                     {navLinks.map((link)=>(
                         <Link 
@@ -36,8 +39,43 @@ export default function Header(){
                     className="bg-zinc-100 hover:bg-white text-zinc-900 text-sm font-semibold uppercase px-6 py-2.5 rounded-full transition-colors">
                         Request a Quote
                     </Link>
-                </nav>
+                 </nav>
+
+                    {/*mobile menu button */}
+                    <button
+                    type ="button"
+                    onClick = {() => setMenuOpen(!isMenuOpen)}
+                    className = "md:hidden p-2 text-white"
+                    aria-label = {isMenuOpen ? "Close menu" : "Open Menu"}
+                    aria-expanded = {isMenuOpen}
+                    >
+                        {isMenuOpen ?(
+                            <svg width ="24" height ="24" viewBox = "0 0 24 24" fill = "none" stroke = "currentColor" strokeWidth="2">
+                                <path d = "M6 6l12 12M18 6L6 18" />
+                            </svg>
+                        ):(
+                            <svg width ="24" height = "24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                                <path d= "M4 7h16M4 12h16M4 17h16" />
+                            </svg>
+                        )}
+                    </button>
             </div>
+
+            {/*mobile dropdown*/}
+            {isMenuOpen && (
+                <nav className = "md:hidden border-t border-white/10 px-6 pb-6">
+                    {navLinks.map((link) =>(
+                        <Link
+                        key = {link.href}
+                        href ={link.href}
+                        onClick ={() => setMenuOpen(false)}
+                        className = "block py-4 text-lg text-white border-b border-white/10"
+                        >
+                            {link.label}
+                        </Link>
+                    ))}
+                </nav>
+            )}
         </header>
     );   
 }
