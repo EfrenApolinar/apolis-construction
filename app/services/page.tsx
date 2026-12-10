@@ -100,7 +100,35 @@ export default function Services(){
             
             </section>
 
+            {/*Services Section*/}
+            <section id = "services" className = "px-6 lg:px-12 py-20">
+                <h2 className = "text-2xl md:text-3xl font-light text-white">Our Services</h2>
+                <div className ="mt-12 space-y-16 lg:space-y-24">
+                    {services.map((service,i)=>(
+                        <div
+                        key={service.title}
+                        className={`flex flex-col lg:flex-row lg:items-center gap-8 lg:gap-16 ${
+                            i%2=== 1? "lg:flex-row-reverse" : ""
+                    }`}
+                    >
+                        <img
+                        src = {service.image}
+                        alt = {service.title}
+                        className = "w-full lg:w-1/2 aspect-[4/3] object-cover"
+                        />
 
+                        <div className = "lg:w-1/=2">
+                            <span clasName = "text-xsd font-semibold text-zinc-500">
+                                {String(i+1).padStart(2, "0")}
+                            </span>
+
+                            <h3 className = "mt-3 text-2xl font-light text-white">{service.title}</h3>
+                            <p className = "mt-4 text-zinc-400 leading-relaxed">{service.text}</p>
+                        </div>
+                    </div>
+                    ))}
+                </div>
+            </section>
         </main>
     );
 }
