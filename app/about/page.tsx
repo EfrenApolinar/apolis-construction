@@ -61,6 +61,8 @@ export default function AboutPage(){
                             we appreoach every project.
                         </p>
                     </div>
+                </div>
+            </section>
 
                     {/*Values */}
                     <section className="px-6 lg:px-12 py-20">
@@ -103,8 +105,6 @@ export default function AboutPage(){
                             Request a Quote
                         </Link>
                     </section>
-                </div>
-            </section>
             
         </main>
     );
