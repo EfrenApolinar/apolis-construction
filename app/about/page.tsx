@@ -84,7 +84,25 @@ export default function AboutPage(){
                             ))}
                         </ol>
                     </section>
+                    
 
+                    {/*Cal to action */}
+                    <section className="bg-[#1a2421] px-6 lg:px-12 py-20">
+                        <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-8">
+                            <h2 className="text-2xl md:text-3xl font-light text-white">
+                                Let's talk about your project
+                            </h2>
+                            <p className="mt-3 text-zinc-400">
+                                Free estimates for residential and commercial work, big or small.
+                            </p>
+                        </div>
+                        <Link
+                        href="quotes"
+                        className="shink-0 bg-white text-zinc-950 text-xs font-semibold uppercase tracking-widest px-8 py-4 hover:bg-zinc-200 transition-colors"
+                        >
+                            Request a Quote
+                        </Link>
+                    </section>
                 </div>
             </section>
             
