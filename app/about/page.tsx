@@ -73,13 +73,13 @@ export default function AboutPage(){
                         </h2>
                         
                         <ol className="mt-12 grid md:grid-cols-3 gap-10">
-                            {values.map((values,i)=>(
+                            {values.map((values, i)=>(
                                 <li key = {values.title} className="border-t border-white/20 pt-6">
                                     <span className="text-xs font-semibold text-zinc-500">
                                         {String(i+1).padStart(2, "0")}
                                     </span>
                                     <h3 className="mt-3 text-xl font-light text-white">{values.title}</h3>
-                                    <p className="mt-3 textr-sm text-zinc-400 leading-relaxed">{values.text}</p>
+                                    <p className="mt-3 text-sm text-zinc-400 leading-relaxed">{values.text}</p>
                                 </li>
                             ))}
                         </ol>
