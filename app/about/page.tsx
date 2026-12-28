@@ -100,7 +100,7 @@ export default function AboutPage(){
                         </div>
                         <Link
                         href="quotes"
-                        className="shink-0 bg-white text-zinc-950 text-xs font-semibold uppercase tracking-widest px-8 py-4 hover:bg-zinc-200 transition-colors"
+                        className="shrink-0 bg-white text-zinc-950 text-xs font-semibold uppercase tracking-widest px-8 py-4 hover:bg-zinc-200 transition-colors"
                         >
                             Request a Quote
                         </Link>
