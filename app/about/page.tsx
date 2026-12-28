@@ -45,8 +45,45 @@ export default function AboutPage(){
                         <p className="text-xs font-semibold uppercase tracking-widest text-zinc-500">
                             Our beginning
                         </p>
-                        <h2 className="mt-4 text-2xl md:text-3xl font-light text-white"></h2>
+                        <h2 className="mt-4 text-2xl md:text-3xl font-light text-white">
+                            It started with a paintbrush
+                        </h2>
                     </div>
+
+                    <div className="lg:col-span-2 spoace-y-6 text-zinc-400 leading-relaxed">
+                        <p className="text-xl md:text-2xl font-light text-zinc-200 leading-relaxed">
+                            Before there was Apolis Construction, there was a man, a painter who spent 20 years in the trade
+                        </p>
+                        <p>
+                            When his sons were old enough to work, he brought them onto his jobs. He
+                            taught them the fundamentals first; patching, repairing wals, and doing
+                            the careful prep that makes a finish last. Those leassons are still how 
+                            we appreoach every project.
+                        </p>
+                    </div>
+
+                    {/*Values */}
+                    <section className="px-6 lg:px-12 py-20">
+                        <p className="text-xs font-semibold uppercase tracking-widest text-zinc-500">
+                            What guides the work
+                        </p>
+
+                        <h2 className="mt-4 text-2xl md:text-3xl font-light text-white">
+                            How we work
+                        </h2>
+                        
+                        <ol className="mt-12 grid md:grid-cols-3 gap-10">
+                            {values.map((values,i)=>(
+                                <li key = {values.title} className="border-t border-white/20 pt-6">
+                                    <span className="text-xs font-semibold text-zinc-500">
+                                        {String(i+1).padStart(2, "0")}
+                                    </span>
+                                    <h3 className="mt-3 text-xl font-light text-white">{values.title}</h3>
+                                    <p className="mt-3 textr-sm text-zinc-400 leading-relaxed">{values.text}</p>
+                                </li>
+                            ))}
+                        </ol>
+                    </section>
 
                 </div>
             </section>
