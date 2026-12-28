@@ -72,7 +72,7 @@ export default function AboutPage(){
                             How we work
                         </h2>
                         
-                        <ol className="mt-12 grid md:grid-cols-3 gap-10">
+                        <ol className="mt-12 grid lg:grid-cols-3 gap-10">
                             {values.map((values, i)=>(
                                 <li key = {values.title} className="border-t border-white/20 pt-6">
                                     <span className="text-xs font-semibold text-zinc-500">
